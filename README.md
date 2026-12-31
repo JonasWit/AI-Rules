@@ -4,7 +4,7 @@
 
 **Rules that make AI agents break less code — written so they can be enforced, not just declared.**
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 ![Docs: English](https://img.shields.io/badge/docs-English-red)
 ![Check: one command](https://img.shields.io/badge/check-one%20command-success)
 
@@ -264,5 +264,5 @@ uv run pytest
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). Unless stated otherwise in a subdirectory, the contents are
-published under that license.
+MITNC-1.1 (MIT + No Capture, source-available) — see [`LICENSE`](LICENSE). Unless stated otherwise
+in a subdirectory, the contents are published under that license.

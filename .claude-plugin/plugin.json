@@ -9,7 +9,7 @@
   },
   "homepage": "https://github.com/JonasWit/AI-Rules",
   "repository": "https://github.com/JonasWit/AI-Rules",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.1",
   "keywords": [
     "ai-rules",
     "tdd",
